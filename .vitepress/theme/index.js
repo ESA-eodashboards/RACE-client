@@ -1,5 +1,9 @@
 // https://vitepress.dev/guide/custom-theme
 import ESA from "@eox/pages-theme-esa";
+import {
+  trackEoxActivity,
+  trackRouterNavigation,
+} from "@eox/pages-theme-eox/src/helpers.js";
 import Layout from "./Layout.vue";
 
 export default {
@@ -7,6 +11,8 @@ export default {
   Layout,
   async enhanceApp({ app, router, siteData }) {
     if (!import.meta.env.SSR) {
+      trackRouterNavigation(router);
+      trackEoxActivity(true, router);
       await import("./style.css");
       await import("../../.eodash/dist/eo-dash");
       if(!customElements.get('eox-storytelling')) await import("@eox/storytelling");

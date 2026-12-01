@@ -12,22 +12,19 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@eodash/eodash": "^5.10.0",
-    "@eox/storytelling": "^1.14.0",
-    "@eox/pages-theme-eox": "^1.9.0",
-    "@eox/esa-ui": "^1.19.1",
+    "@eodash/eodash": "^5.11.0",
+    "@eox/storytelling": "^1.15.0",
+    "@eox/pages-theme-eox": "^2.4.0",
+    "@eox/esa-ui": "^1.19.3",
     "ol-ext": "^4.0.31",
     "pinia": "^4.0.3",
     "proj4": "^2.15.0",
     "vue": "^3.5.13",
     "vuetify": "^3.8.3"
   },
-  "overrides": {
-    "@eodash/stac": "^0.2.0"
-  },
   "devDependencies": {
     "vitepress": "^1.6.3",
-    "@eox/pages-theme-esa": "^0.8.2",
+    "@eox/pages-theme-esa": "^0.8.5",
     "@eox/eslint-config": "^2.0.0",
     "@types/ol": "^7.0.0",
     "@types/ol-ext": "npm:@siedlerchr/types-ol-ext@^3.6.2",
