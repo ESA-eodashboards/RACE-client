@@ -12,7 +12,7 @@ export default {
   async enhanceApp({ app, router, siteData }) {
     if (!import.meta.env.SSR) {
       trackRouterNavigation(router);
-      trackEoxActivity(true, router);
+      trackEoxActivity(true, router, { preset: "all" });
       await import("./style.css");
       await import("../../.eodash/dist/eo-dash");
       if(!customElements.get('eox-storytelling')) await import("@eox/storytelling");
